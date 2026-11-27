@@ -3,9 +3,11 @@ The Kryptonian Epic
 
 "The Kryptonian Epic" Max Landis DC inspired universe.
 
-Below is a set of a links to a screenwriter, who has had a turbulent 'canceled' career in recent years, but is still releasing exceptionally interesting content.
-He conveys an entire saga, retelling his own reinterpretation of superman. He does this by just talking to the camera and then ups the anti by getting some of his friends dressed in cosplay, filming re-enactments in a theatre and short amateur animated sequences with an original soundtrack.
-It's a really impressive and immersive way of storytelling that is somewhere between 'writing', 'theatre performance' and 'a movie' series.
+Below is a set of a links to Max Landis, a screenwriter, who has had a turbulent 'canceled' career in recent years, but is still releasing exceptionally interesting home grown content.
+He conveys an entire comic-book saga, retelling his own reinterpretation of superman.
+He does this by just talking to the camera and then ups the anti by getting some of his friends dressed in cosplay, filming re-enactments in a theatre and short amateur animated sequences with an original soundtrack.
+It's a really impressive and immersive medium of storytelling that is somewhere between 'writing', 'theatre performance' and 'a movie' series.
+
 
 Earlier Projects
 ----------------
@@ -124,3 +126,10 @@ The following works of the epic have been referenced in various videos but have 
 
 
  For whatever reason, any edits I try to make to this comment won't go through, so if you don't see the other correction (that the writer made, so it's legit) I got the placement of Deposition wrong, it takes place parallel to For All Mankind, around the midpoint! For anyone trying to place it in watch order, I think it's best viewed directly after For All Mankind, but if you wanna be faithful, there's a decent breakpoint in The Death of Batman to view Deposition, right before "NO LUCK" begins, though imo that breaks Death's flow in a way I don't think is worth it. 
+
+
+Max Landis
+----------
+
+* [The Truth About Max Landis' Big Hollywood Comeback](https://www.youtube.com/watch?v=FpVEcoNNJuA) Dec 2026
+  * > HEY sorry if it's not clear, but this is in response to the fact that I trended on twitter earlier this year with mainstream entertainment news claiming I was making some kind of comeback.  This was essentially bullshit but I was too nervous to address it until now, but it's gained enough momentum I thought I'd say something

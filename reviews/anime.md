@@ -80,6 +80,17 @@ Sh15uya
 
 ## Recommended (not watched)
 
+### Adams recommendations
+Laid Back Camp
+Touring after the apocalypse
+Ghost in the shell (remake)
+Rock is a ladies modesty (music)
+Zombie-land Saga
+Synpogear (What Macross Delta wanted to be) (soundtrack)
+
+
+### Other
+
 Death Parade (afterlife pugatory)
 Gnosia (Timeloop game)
 Outlaw Star

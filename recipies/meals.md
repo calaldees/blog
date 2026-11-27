@@ -194,6 +194,44 @@ Side note: Shebson was a raby in Southend. This was a fun childhood misconceptio
 * 3 potatoes (mash)
 
 
+Mikes Shebsons
+--------------
+
+It’s actually Cottage Pie.  Shepherds Pie is made with lamb and can be made by exactly the same method using minced lamb instead of beef.
+
+500g minced beef (usually 5 or 10% fat)
+1 medium sized onion
+Glug of vegetable oil (I use Mazola rapeseed oil)
+2 or 3 sticks of celery
+2 teaspoonsful of Italian mixed herbs.
+2 teaspoonsful of “Really Lazy” garlic or other types of garlic can be used
+Several twists of fresh ground black pepper
+3-4 twists of sea salt
+1 beef stock cube in ½ pint (250ml) boiled water
+1 400g tin of chopped tomatoes
+250g carrots
+4 medium sized mushrooms or equivalent (eg: 8-12 button mushrooms)
+Handful of frozen peas (optional)
+3 medium sized baking potatoes
+About 1-2 oz (40/60g) Tomor margarine (or your choice of marg)
+
+Using a large saucepan, put in a glug of oil. Using a low heat, add the onion, finely chopped, and celery, finely sliced (across the stems) and soften.  Add the ground black pepper and salt and stir occasionally while the vegetables soften (about 5 mins or so).  Add the minced meat and brown it.  Add the herbs and garlic and stir in to mix fairly evenly. Then add the stock and stir in.  Add the tinned tomatoes and stir in.    Add the carrots and stir in.  Slice and add the mushrooms and stir in. Add the peas and stir in.  Cover and simmer on low heat, stirring occasionally.
+
+While the meat is simmering, using another saucepan, peel and cut each potato into 5 or 6 similar sized pieces, cover with lightly salted water and boil for 20 mins. When the potatoes are soft, drain them and mash with the Tomor until creamy texture.  You can add grated cheese and/or more sliced celery and/or sea salt and black pepper, in the mash, if you want.
+
+Remove the meat mixture from the heat and turn it into a large casserole.  Spoon the mashed potato evenly over the meat mixture and spread it to completely cover the mixture to the edges, as far as practicable.  You can add grated cheese or some more Tomor to the surface of the mash, if you want.  Place the casserole in the middle of a pre-heated oven at 170 -180C for 30-40 minutes or until browned to your taste.
+
+I put a baking sheet on the shelf below or oven floor, to catch overflow (which it will) from the casserole as it cooks.
+
+Serve immediately, or keep warm until you are ready to serve, with any combination of vegetables you choose or nothing else.
+
+Any leftovers can be kept in the fridge and safely reheated once.
+
+When you’ve made it a couple of times, it becomes muscle memory and it’s pretty quick to concoct.
+
+
+
+
 Mikes 'Rat'
 -----------
 
